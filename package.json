@@ -1,0 +1,1 @@
+{"name":"campus-press","private":true,"type":"module","scripts":{"start":"node build.mjs && node server.mjs"}}
